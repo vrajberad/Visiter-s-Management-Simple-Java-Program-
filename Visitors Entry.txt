@@ -1,0 +1,17 @@
+Date: 2025-12-07
+ID     | Name                 | Phone        | Purpose              | Mode            | Entry Time         | Exit Time         
+------------------------------------------------------------------------------------------------------------------------------------------
+1775   | Vidraj               | 8855010172   | Regular              |                 | 07-Dec 04:32 PM    | 08-Dec 11:01 AM   
+4462   | ro                   | 8844993399   | Regular              | Walk            | 07-Dec 04:32 PM    | 07-Dec 07:50 PM   
+6016   | Om                   | 8833994499   | n                    | Walk            | 07-Dec 04:33 PM    | 07-Dec 04:33 PM   
+7785   | Harsh                | 7058729829   | Regular              | Walk            | 08-Dec 10:57 AM    | 05-Jan 02:50 PM   
+6136   | Vladmir Putin        | 3399445599   | Ukraine              | II-96-300PU     | 08-Dec 10:59 AM    | PENDING           
+7398   | Viraj B              | 8855010181   | Regular              | MH16BN0494      | 09-Dec 11:16 AM    | 09-Dec 11:16 AM   
+8645   | Viraj B              | 8833449900   | Admission            | MH16BN0494      | 09-Dec 11:21 AM    | PENDING           
+7022   | Ronny                | 9912349660   | Enquiry              | MH19Fk4543      | 09-Dec 02:20 PM    | PENDING           
+9673   | Boy                  | 8855030341   | Admission            | Walk            | 09-Dec 02:26 PM    | PENDING           
+6833   | gjg                  | 8866443322   | admission            | Walk            | 09-Dec 02:29 PM    | PENDING           
+8123   | Amruta               | 8855010182   | Regular              | Walk            | 09-Dec 02:31 PM    | 09-Dec 02:31 PM   
+1514   | Yaxh Pardeshi        | 9944550022   | Adimission           | walk            | 05-Jan 02:49 PM    | 05-Jan 02:50 PM   
+6089   | Prajwal              | 8855010171   | Admission            | walk            | 06-Jan 03:45 PM    | PENDING           
+4877   | Amruta               | 1234567890   | purpose              | walk            | 06-Jan 03:48 PM    | 06-Jan 03:49 PM   

@@ -1,0 +1,4 @@
+Roll No  | Name            | Dept       | Phone        | Entry Time         | Exit Time          | Status         
+------------------------------------------------------------------------------------------------------------------------
+11       | Viraj           | Cs         | 88550101711  | 08-Dec 07:57 PM    | 08-Dec 07:59 PM    | LATE ENTRY (EARLY)
+33       | Viraj           | sfs        | 23           | 08-Dec 07:58 PM    | PENDING            | LATE ENTRY     

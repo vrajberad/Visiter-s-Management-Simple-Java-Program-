@@ -1,0 +1,2 @@
+VisitorID | Name | Phone | Purpose | EntryTime | ExitTime
+I am learning Java IO Streams.
